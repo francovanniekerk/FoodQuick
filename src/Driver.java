@@ -18,7 +18,7 @@ public class Driver {
   public static String findDriver(String restaurantCity, String customerCity)
       throws FileNotFoundException {
     String selectedDriver = "";
-    int smallestLoad = Integer.MAX_VALUE;
+    int lowestDeliveryLoad = Integer.MAX_VALUE;
     boolean customerCityCovered = false;
 
     File drivers = new File("driver-info.txt");
@@ -53,8 +53,8 @@ public class Driver {
         }
 
         // Keep the first driver if two loads are equal.
-        if (selectedDriver.isEmpty() || load < smallestLoad) {
-          smallestLoad = load;
+        if (selectedDriver.isEmpty() || load < lowestDeliveryLoad) {
+          lowestDeliveryLoad = load;
           selectedDriver = driverName;
         }
       }
