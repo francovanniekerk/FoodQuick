@@ -13,7 +13,7 @@ public class Driver {
    * @param restaurantCity the city where the restaurant prepares the order
    * @param customerCity   the city where the customer wants the order delivered
    * @return the selected driver's name, or an empty string if delivery is unavailable
-   * @throws FileNotFoundException if drivers.txt cannot be opened
+   * @throws FileNotFoundException if driver-info.txt cannot be opened
    */
   public static String findDriver(String restaurantCity, String customerCity)
       throws FileNotFoundException {
@@ -21,7 +21,7 @@ public class Driver {
     int smallestLoad = Integer.MAX_VALUE;
     boolean customerCityCovered = false;
 
-    File drivers = new File("drivers.txt");
+    File drivers = new File("driver-info.txt");
 
     try (Scanner driverFile = new Scanner(drivers)) {
       while (driverFile.hasNextLine()) {
