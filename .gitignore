@@ -1,0 +1,10 @@
+# IntelliJ IDEA configuration files
+.idea/
+*.iml
+
+# Compiled Java files
+*.class
+out/
+
+# Generated invoice
+invoice.txt
